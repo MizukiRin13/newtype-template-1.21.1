@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "newtype",
+	"version": "${version}",
+	"name": "Newtype",
+	"description": "my first mod :3",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/newtype/icon.jpg",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"rin.newtype.Newtype"
+		],
+		"client": [
+			"rin.newtype.client.NewtypeClient"
+		],
+		"fabric-datagen": [
+			"rin.newtype.client.NewtypeDataGenerator"
+		]
+	},
+	"mixins": [
+		"newtype.mixins.json",
+		{
+			"config": "newtype.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
