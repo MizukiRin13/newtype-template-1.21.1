@@ -3,6 +3,8 @@ package rin.newtype;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
+import rin.newtype.block.ModBlocks;
+import rin.newtype.item.ModItems;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -22,6 +24,8 @@ public class Newtype implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 
 	public static Identifier id(String path) {

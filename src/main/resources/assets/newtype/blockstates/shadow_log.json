@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "":{
+            "model": "newtype:block/shadow_log"
+        }
+    }
+}
